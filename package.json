@@ -1,8 +1,8 @@
 {
   "name": "dsh-global-find",
-  "version": "1.1.0",
+  "version": "1.2.6",
   "type": "module",
-  "description": "Ctrl+F find bar for the whole DSH frame: searches every mounted panel at once, including panels that are currently hidden.",
+  "description": "Ctrl+F find bar for the whole DSH frame: searches every mounted panel at once, labels each result with its area, and loads paged history so long conversations are fully searchable.",
   "keywords": [
     "deepseek",
     "harness",
