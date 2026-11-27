@@ -15,13 +15,13 @@
   ],
   "license": "MIT",
   "author": "王秋淞",
-  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/dsh-global-find#readme",
+  "homepage": "https://github.com/houwudi14010/dsh-global-find#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_GITHUB_USERNAME/dsh-global-find.git"
+    "url": "git+https://github.com/houwudi14010/dsh-global-find.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/dsh-global-find/issues"
+    "url": "https://github.com/houwudi14010/dsh-global-find/issues"
   },
   "engines": {
     "dsh": ">=0.2.1"

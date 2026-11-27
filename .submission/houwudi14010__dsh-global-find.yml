@@ -1,5 +1,5 @@
-url: https://github.com/YOUR_GITHUB_USERNAME/dsh-global-find
-name: YOUR_GITHUB_USERNAME/dsh-global-find
+url: https://github.com/houwudi14010/dsh-global-find
+name: houwudi14010/dsh-global-find
 category: ui
 description:
   en: 'Ctrl+F find bar for the whole DSH frame: it searches every mounted panel at once, including panels that are currently hidden or collapsed, reports matches that sit in a region you cannot see instead of jumping there, and highlights them with the CSS Custom Highlight API without touching the conversation DOM.'
