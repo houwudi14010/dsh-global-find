@@ -1,0 +1,3 @@
+- insert:
+    - id: global-find
+      name: 'dsh-global-find'

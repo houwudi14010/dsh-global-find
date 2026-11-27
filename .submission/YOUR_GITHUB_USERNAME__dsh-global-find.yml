@@ -1,0 +1,6 @@
+url: https://github.com/YOUR_GITHUB_USERNAME/dsh-global-find
+name: YOUR_GITHUB_USERNAME/dsh-global-find
+category: ui
+description:
+  en: 'Ctrl+F find bar for the whole DSH frame: it searches every mounted panel at once, including panels that are currently hidden or collapsed, reports matches that sit in a region you cannot see instead of jumping there, and highlights them with the CSS Custom Highlight API without touching the conversation DOM.'
+  zh: '整个 DSH 界面的 Ctrl+F 查找条：一次搜索所有已挂载面板（含当前隐藏或折叠的面板），命中落在看不见的区域时会明确告知而不假装跳转，并用 CSS Highlight 上色、不改动对话 DOM。'

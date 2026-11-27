@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "页内查找",
+    "description": "按 Ctrl+F（macOS 为 Cmd+F）打开查找条，搜索整个页面（含所有已挂载的标签页），命中用 CSS Highlight 上色，不改动对话 DOM。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Global Find",
+    "description": "Opens a find bar with Ctrl+F (Cmd+F) that searches the whole page, including every mounted panel, and paints matches without touching the conversation DOM.",
+    "detail": "docs/DETAIL.md"
+  }
+}
